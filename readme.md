@@ -55,6 +55,10 @@ usb-net-toggle --off      # Disable USB tethering (switches back to MTP)
 usb-net-toggle --status   # Print interface state, battery, Wi-Fi RSSI, and data status
 ```
 
+## Screenshot of GUI
+<img width="443" height="323" alt="image" src="https://github.com/user-attachments/assets/3f096c52-1466-4af0-8610-15f4263441a2" />
+
+
 ## License
 
 MIT
